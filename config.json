@@ -1,0 +1,12 @@
+{
+  "bindings": {
+    "P1_Forward": "W",
+    "P1_Fire": "Mouse0",
+    "P2_Forward": "UpArrow",
+    "P2_Fire": "RightShift"
+  },
+  "matchSettings": {
+    "duration": 120,
+    "scoreToWin": 10
+  }
+}
